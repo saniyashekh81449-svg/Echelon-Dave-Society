@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Echelon Dev Society</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo" > <img src="eds - Copy.png" height="60px" width="60px"></div>
+        <div class="brand-text">
+          <span class="name">Echelon</span>
+          <small class="sub"> Dev Society </small>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#what">What we do</a>
+        <a href="#join" id="joinBtnHeader">Join</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="menu">☰</button>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">Echelon Dev Society</h1>
+      <p class="hero-sub">Join a community of passionate developers, designers, and innovators creating tomorrow's technology today.</p>
+      <div class="hero-cta">
+        <button class="btn primary" id="joinBtn">Join the Community</button>
+        <a class="btn ghost" href="#what" style="color: aliceblue;">Explore</a>
+      </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about container">
+    <h2 class="h">About Us</h2>
+    <p class="lead">Echelon Dev Society is a tech community for developers of all levels. We run workshops, hackathons, open-source projects, mentorship circles and community events to help members grow their skills and ship real products.</p>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section id="what" class="section what container">
+    <h2 class="h">What we do</h2>
+    <div class="grid cards">
+      <article class="card">
+        <div class="card-icon">💻</div>
+        <h3>Open Source Projects</h3>
+        <p>Contribute to collaborative projects, learn best practices and build portfolio-ready work.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🎤</div>
+        <h3>Tech Meetups</h3>
+        <p>Monthly talks, workshops and lightning sessions led by practitioners and community members.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Hackathons & Challenges</h3>
+        <p>Team up, problem-solve and build prototypes — prizes, mentorship and networking included.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" class="section join container">
+    <h2>Be Part of the Echelon</h2>
+    <p class="lead">Beginner or expert — there's a place for you. Join events, find mentors, and collaborate on real projects.</p>
+    <button class="btn primary" id="joinBtn2">Join Now</button>
+  </section>
+
+  
+  <!-- FOOTER -->
+  
+  <!-- ===== Footer ===== -->
+  <footer>
+    <h3>Quick Links</h3>
+    <p>
+      <a href="#about">About</a> | 
+      <a href="#what">What We Do</a> |  | 
+      <a href="#join">Join</a>
+    </p>
+    <section>
+    <p>📧 saniyashekh81449@gmail.com | 📱 +91-9329861933 | 📍 CDGI, Indore, MP</p></section>
+    <p>© 2025 Echelon Dev Society. Made with ❤️ by our community. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== Popup ===== -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" id="closePopup">&times;</span>
+      <h2>Welcome!</h2>
+      <p>Thank you for joining Echelon Dev Society 🚀</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+  <!-- JOIN MODAL -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="backdrop"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <h3 id="modalTitle">Join Echelon Dev Society</h3>
+      <p class="muted">Sign up to receive event invites, mentorship opportunities and project calls.</p>
+
+      <form id="joinForm" class="form">
+        <label>
+          Name
+          <input type="text" id="name" name="name" required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" name="email" required />
+        </label>
+
+        <label>
+          What are you interested in?
+          <select id="interest" name="interest">
+            <option>Open Source</option>
+            <option>Workshops</option>
+            <option>Hackathons</option>
+            <option>Mentorship</option>
+            <option>Collaboration</option>
+          </select>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Request Invite</button>
+          <button type="button" class="btn ghost" id="modalCancel">Cancel</button>
+        </div>
+
+        <p id="formMsg" class="muted form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
